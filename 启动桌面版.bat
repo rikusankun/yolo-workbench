@@ -2,13 +2,14 @@
 setlocal
 cd /d "%~dp0"
 
-if not exist ".venv\Scripts\pythonw.exe" (
-    echo Missing .venv, please run setup.ps1 first.
+set "PY=D:\pyenvs\yanyun-ml\Scripts\pythonw.exe"
+if not exist "%PY%" (
+    echo Missing shared env D:\pyenvs\yanyun-ml, please run setup.ps1 first.
     pause
     exit /b 1
 )
 
 set "PYTHONPATH=%~dp0src"
 set "PYTHONIOENCODING=utf-8"
-start "" "%~dp0.venv\Scripts\pythonw.exe" -m myyolo gui
+start "" "%PY%" -m myyolo gui
 exit /b 0
