@@ -1,0 +1,9 @@
+.venv/
+runs/
+outputs/
+datasets/*/images/
+datasets/*/labels/
+__pycache__/
+*.pyc
+weights/*.pt
+*.log

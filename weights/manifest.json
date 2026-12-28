@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-28",
+  "license": "AGPL-3.0",
+  "models": [
+    {
+      "name": "yanyun-warn-best",
+      "file": "yanyun-warn-best.pt",
+      "task": "detect",
+      "classes": ["warn"],
+      "imgsz": 640,
+      "size": 5455791,
+      "sha256": "3b34b83c576b06e202851e5cb72ba7c8e7a6f9bdad5775629060626e0c42a93d",
+      "url": "https://github.com/rikusankun/yanyun-kadao-weights/releases/download/v1.0.0/yanyun-warn-best.pt",
+      "note": "燕云十六声「敌人起手预警」单类检测，从 YOLO26n 微调，用于本地实时状态机触发"
+    }
+  ]
+}
+

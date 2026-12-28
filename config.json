@@ -1,0 +1,14 @@
+{
+  "kind": "窗口（进程）",
+  "window": "[Doubao] Aimmy使用方法 - 豆包  630x1032",
+  "weights": "D:\\整理电脑\\开发项目\\YOLO\\weights\\yanyun-warn-best.pt",
+  "conf": 35,
+  "imgsz": 640,
+  "device": "0",
+  "fps": 60,
+  "engine": "auto",
+  "roi": 0,
+  "roi_custom": null,
+  "collect": false,
+  "video": ""
+}
